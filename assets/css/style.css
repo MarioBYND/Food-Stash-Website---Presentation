@@ -213,6 +213,10 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 .lead { max-width: 520px; font-size: 20px; line-height: 1.45; color: var(--body); }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 8px; }
 .chips li { padding: 8px 14px; border-radius: 999px; background: var(--sand); font-size: 14px; font-weight: 500; line-height: 17px; }
+.facts { align-self: stretch; max-width: 520px; margin: 8px 0 0; border-top: 1px solid var(--line); }
+.facts div { display: flex; align-items: baseline; justify-content: space-between; gap: 24px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.facts dt { font-weight: 500; line-height: 1.2; color: var(--muted); }
+.facts dd { margin: 0; font-size: 20px; font-weight: 600; line-height: 1.2; letter-spacing: -.01em; text-align: right; }
 .knowledge { padding-top: 96px; }
 .knowledge__col { width: calc(50% - 24px); display: flex; flex-direction: column; gap: 48px; }
 .sec { display: flex; flex-direction: column; gap: 16px; padding-bottom: 48px; border-bottom: 1px solid var(--line); }
