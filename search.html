@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Search | Food Stash Foundation</title>
+<meta name="description" content="Search foods and recipes.">
+<link rel="icon" href="assets/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="utility"><p>Your donation today will be matched!</p></div>
+<header class="nav">
+  <div class="nav__inner">
+    <a class="nav__logo" href="index.html" aria-label="Food Stash Foundation home"><img src="assets/img/logo.png" width="75" height="40" alt="Food Stash Foundation"></a>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-panel" aria-label="Menu"><span></span><span></span></button>
+    <div class="nav__panel" id="nav-panel">
+      <nav class="nav__links" aria-label="Main">
+        <a href="index.html#what-we-do">Our Programs</a>
+        <a href="index.html#about">About Us</a>
+        <a href="index.html#get-involved">Get Involved</a>
+        <a href="food-skills.html">Food Skills &amp; Knowledge</a>
+      </nav>
+      <div class="nav__actions">
+        <form class="search" action="search.html" method="get" role="search">
+          <svg class="icon" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="7.3" cy="7.3" r="4.6" stroke="currentColor" stroke-width="1.33"/><path d="M11 11l2.7 2.7" stroke="currentColor" stroke-width="1.33" stroke-linecap="round"/></svg>
+          <input type="search" name="q" placeholder="Search" aria-label="Search foods and recipes">
+        </form>
+        <a href="https://www.foodstash.ca" target="_blank" rel="noopener" class="btn btn--orange">Donate $</a>
+      </div>
+    </div>
+  </div>
+</header>
+<main id="main">
+<nav class="crumbs wrap" aria-label="Breadcrumb"><a href="index.html">Home</a> <span class="crumbs__sep">/</span> <span aria-current="page">Search</span></nav>
+<header class="page-head wrap"><h1>Search</h1></header>
+<section class="wrap search-page">
+  <form class="search search--lg" action="search.html" method="get" role="search"><svg class="icon" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="7.3" cy="7.3" r="4.6" stroke="currentColor" stroke-width="1.33"/><path d="M11 11l2.7 2.7" stroke="currentColor" stroke-width="1.33" stroke-linecap="round"/></svg><input type="search" name="q" id="site-search" placeholder="Search foods and recipes" aria-label="Search foods and recipes"></form>
+  <p class="search-page__count" role="status"></p>
+  <div class="grid grid--menu grid--rows" id="results"></div>
+</section>
+<script>window.SEARCH_INDEX = [{"t": "Food", "n": "Apples", "d": "Crisp, sweet fruit that keeps well in the fridge.", "u": "food/apples.html", "i": "assets/img/food-apples.jpg", "k": "fruit a crisp, sweet fruit that keeps for weeks in the fridge. soft or bruised apples are still good for baking and sauce."}, {"t": "Food", "n": "Artichoke", "d": "A thistle bud with a tender, nutty heart.", "u": "food/artichoke.html", "i": "assets/img/food-artichoke-card.jpg", "k": "vegetable the flower bud of a thistle plant. you eat the soft base of each leaf and the tender heart in the centre."}, {"t": "Food", "n": "Asparagus", "d": "Spring spears, best cooked quickly.", "u": "food/asparagus.html", "i": "assets/img/food-asparagus.jpg", "k": "vegetable tender green spears that mark the start of spring. they cook in minutes and are best eaten soon after you get them."}, {"t": "Food", "n": "Avocado", "d": "Creamy fruit that ripens on the counter.", "u": "food/avocado.html", "i": "assets/img/food-avocado.jpg", "k": "fruit a creamy fruit with a large pit and a tough skin. it is picked hard and ripens on the counter."}, {"t": "Food", "n": "Bananas", "d": "Ripen on the counter, freeze when spotty.", "u": "food/bananas.html", "i": "assets/img/food-bananas.jpg", "k": "fruit a soft, sweet fruit that keeps ripening after it is picked. brown, spotty bananas are the sweetest and the best for baking."}, {"t": "Food", "n": "Beets", "d": "Earthy root, sweet when roasted.", "u": "food/beets.html", "i": "assets/img/food-beets.jpg", "k": "vegetable a firm, earthy root that turns sweet when roasted. the leafy tops can be eaten too."}, {"t": "Food", "n": "Bok Choy", "d": "Mild leafy green for stir-fries and soups.", "u": "food/bok-choy.html", "i": "assets/img/food-bok-choy.jpg", "k": "vegetable a mild chinese cabbage with crisp white stalks and soft green leaves. it cooks in a few minutes."}, {"t": "Food", "n": "Broccoli", "d": "Eat the florets and the peeled stalk.", "u": "food/broccoli.html", "i": "assets/img/food-broccoli.jpg", "k": "vegetable a green vegetable with a thick stalk and a head of tight florets. both parts are good to eat."}, {"t": "Recipe", "n": "Bruschetta", "d": "Day-old bread toasted and topped with soft tomatoes, garlic and basil.", "u": "recipes/bruschetta.html", "i": "assets/img/recipe-bruschetta.jpg", "k": "4 ripe tomatoes, diced 1 small handful of fresh basil, torn 2 cloves of garlic 3 tablespoons olive oil 8 slices of day-old bread or baguette salt and pepper bruschetta is an italian starter of toasted bread rubbed with garlic and topped with chopped tomatoes. it is a good way to use bread that has gone dry and tomatoes that have gone soft."}, {"t": "Recipe", "n": "Parmesan Sweet Potato Fries", "d": "Sweet potatoes with a spot or two, baked crisp and finished with parmesan and herbs.", "u": "recipes/parmesan-sweet-potato-fries.html", "i": "assets/img/recipe-parmesan-sweet-potato-fries.jpg", "k": "2 large sweet potatoes, scrubbed 2 tablespoons oil 1/2 teaspoon salt 1/2 teaspoon garlic powder 1/4 cup grated parmesan 1 tablespoon chopped parsley or dried herbs sweet potatoes with a few spots or soft patches are still good once trimmed. cut into sticks and baked at high heat, they turn crisp at the edges without deep frying."}, {"t": "Recipe", "n": "Vegetable Fried Rice", "d": "Leftover rice and whatever vegetables need using up, tossed in a hot pan.", "u": "recipes/vegetable-fried-rice.html", "i": "assets/img/recipe-vegetable-fried-rice.jpg", "k": "3 cups cold cooked rice 2 cups chopped vegetables, such as carrots, broccoli, peas or bok choy 2 eggs, beaten 2 cloves of garlic, chopped 2 tablespoons oil 2 tablespoons soy sauce 2 green onions, sliced fried rice works best with rice cooked a day ahead, because cold rice is drier and does not clump. almost any vegetable can go in, which makes it a good way to clear out the fridge."}, {"t": "Recipe", "n": "Banana Bread", "d": "The best use for bananas that have turned brown and spotty.", "u": "recipes/banana-bread.html", "i": "assets/img/recipe-banana-bread.jpg", "k": "3 very ripe bananas 1/3 cup melted butter or oil 1/2 cup sugar 1 egg 1 teaspoon vanilla 1 teaspoon baking soda 1 pinch of salt 1 1/2 cups all-purpose flour banana bread is made for bananas that are too brown and soft to eat. the riper they are, the sweeter and more moist the loaf will be."}, {"t": "Recipe", "n": "Garden Minestrone", "d": "A hearty soup for soft carrots, celery and tomatoes, with a handful of pasta.", "u": "recipes/garden-minestrone.html", "i": "assets/img/recipe-garden-minestrone.jpg", "k": "2 tablespoons oil 1 onion, chopped 2 carrots, chopped 2 stalks of celery, chopped 2 cloves of garlic, chopped 1 can (796 ml) diced tomatoes, or 4 soft tomatoes, chopped 6 cups vegetable stock or water 1 can (540 ml) white or kidney beans, drained 1 cup small pasta salt and pepper minestrone is an italian vegetable soup with beans and pasta. there is no fixed recipe, so it suits whatever vegetables are starting to soften."}, {"t": "Recipe", "n": "Veggie Frittata", "d": "Eggs baked with leftover vegetables, cheese and herbs. Good for any meal.", "u": "recipes/veggie-frittata.html", "i": "assets/img/recipe-veggie-frittata.jpg", "k": "6 eggs 1/4 cup milk 2 cups cooked or chopped vegetables 1/2 onion, chopped 1/2 cup grated cheese 1 tablespoon oil salt and pepper a frittata is an italian baked omelette. it turns a few eggs and a cup or two of leftover vegetables into a full meal, hot or cold."}, {"t": "Recipe", "n": "Roasted Tomato Pasta", "d": "Very ripe tomatoes roasted into a simple sauce for any pasta you have.", "u": "recipes/roasted-tomato-pasta.html", "i": "assets/img/recipe-roasted-tomato-pasta.jpg", "k": "1 kg very ripe tomatoes, halved 4 cloves of garlic, unpeeled 3 tablespoons olive oil 1 teaspoon dried oregano or a handful of fresh basil 400 g pasta, any shape salt and pepper this sauce is made by roasting very ripe tomatoes with garlic and oil until they collapse, then mashing them. roasting brings out the sweetness in tomatoes that are too soft to eat fresh."}, {"t": "Recipe", "n": "Apple Crumble", "d": "Bruised apples baked under a buttery oat topping.", "u": "recipes/apple-crumble.html", "i": "assets/img/recipe-apple-crumble.jpg", "k": "6 apples, cored and sliced 2 tablespoons sugar 1 teaspoon cinnamon 3/4 cup rolled oats 1/2 cup all-purpose flour 1/3 cup brown sugar 1/3 cup cold butter, cubed a crumble is baked fruit under a topping of oats, flour, sugar and butter. bruised or wrinkled apples are fine here, because they soften in the oven anyway."}, {"t": "Recipe", "n": "French Toast", "d": "Stale bread soaked in egg and milk, then pan-fried until golden.", "u": "recipes/french-toast.html", "i": "assets/img/recipe-french-toast.jpg", "k": "8 slices of stale bread 3 eggs 3/4 cup milk 1 teaspoon cinnamon 1 teaspoon vanilla butter or oil for the pan french toast is bread soaked in egg and milk, then fried. stale bread is better than fresh for this, because it soaks up the mixture without falling apart."}, {"t": "Recipe", "n": "Grilled Artichokes", "d": "Halved artichokes charred on the grill and served with a lemon dip.", "u": "recipes/grilled-artichokes.html", "i": "assets/img/recipe-grilled-artichokes.jpg", "k": "2 large artichokes 1 lemon 2 tablespoons olive oil 1/4 cup mayonnaise or plain yogurt 1 clove of garlic, finely chopped salt and pepper the artichokes are steamed until tender, then finished on a hot grill for a smoky flavour. the lemon dip is for the leaves and the heart."}, {"t": "Recipe", "n": "Spinach Artichoke Dip", "d": "A warm, creamy dip for wilting spinach and leftover artichoke hearts.", "u": "recipes/spinach-artichoke-dip.html", "i": "assets/img/recipe-spinach-artichoke-dip.jpg", "k": "4 cups spinach, chopped 1 cup cooked or canned artichoke hearts, chopped 1 cup cream cheese, softened 1/2 cup sour cream or plain yogurt 1/2 cup grated cheese 1 clove of garlic, finely chopped salt and pepper this baked dip uses spinach that has started to wilt and any leftover or canned artichoke hearts. it is served warm with bread, crackers or raw vegetables."}, {"t": "Recipe", "n": "Artichoke Frittata", "d": "Artichoke hearts and leftover greens baked into eggs.", "u": "recipes/artichoke-frittata.html", "i": "assets/img/recipe-artichoke-frittata.jpg", "k": "6 eggs 1/4 cup milk 1 cup cooked or canned artichoke hearts, sliced 2 cups leafy greens, chopped 1/2 cup grated cheese 1 tablespoon oil salt and pepper a frittata is an italian baked omelette. this one uses leftover artichoke hearts and any greens that need using up."}];</script>
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__cols">
+      <div class="footer__brand">
+        <img src="assets/img/logo-white.png" width="90" height="48" alt="Food Stash Foundation">
+        <p>Charity Number: #748078524RR0001</p>
+      </div>
+      <div class="footer__col">
+        <h2>Get in Touch</h2>
+        <ul><li><a href="https://www.foodstash.ca" target="_blank" rel="noopener">Contact Us</a></li><li><a href="tel:+16048629701">604-862-9701</a></li></ul>
+      </div>
+      <div class="footer__col">
+        <h2>Our Warehouse</h2>
+        <ul><li>100-290 E 1st Ave</li><li>Vancouver, BC V5T 1A6</li></ul>
+      </div>
+      <div class="footer__col">
+        <h2>Links</h2>
+        <ul><li><a href="https://www.foodstash.ca" target="_blank" rel="noopener">Donate</a></li><li><a href="https://www.foodstash.ca" target="_blank" rel="noopener">Careers</a></li><li><a href="https://www.foodstash.ca" target="_blank" rel="noopener">Privacy Policy</a></li><li><a href="https://www.foodstash.ca/market" target="_blank" rel="noopener">Looking for food?</a></li><li><a href="index.html#newsletter">Subscribe to our Newsletter</a></li></ul>
+      </div>
+    </div>
+    <div class="footer__legal">
+      <p>Food Stash Foundation operates on the unceded territories of the səl̓ilw̓ətaʔɬ (Tsleil-Waututh), Sḵwx̱wú7mesh (Squamish) and xʷməθkʷəy̓əm (Musqueam) Nations.</p>
+      <p>© 2021 Food Stash Foundation. All rights reserved.</p>
+    </div>
+    <p class="footer__concept">Student concept project for a design course. This is not the official Food Stash Foundation website. Visit <a href="https://www.foodstash.ca" target="_blank" rel="noopener">foodstash.ca</a> for the real one.</p>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
