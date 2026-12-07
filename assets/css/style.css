@@ -224,6 +224,8 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 .sec > p, .lines li, .steps li { font-size: 17px; color: var(--body); }
 .sec > p { line-height: 1.6; }
 .lines li, .steps li { line-height: 1.8; }
+.ing-groups { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.ing-label { font-size: 14px; font-weight: 500; line-height: 17px; color: var(--muted); margin-bottom: 8px; }
 .steps { counter-reset: step; }
 .steps li { counter-increment: step; display: grid; grid-template-columns: 28px 1fr; }
 .steps li::before { content: counter(step) "."; }
@@ -327,6 +329,7 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
   .knowledge__col { gap: 40px; }
   .sec { padding-bottom: 40px; }
   .sec h2 { font-size: 28px; }
+  .ing-groups { grid-template-columns: 1fr; }
   .tiles { grid-template-columns: 1fr; gap: 8px; }
   .tile { min-height: 0; padding: 20px; flex-direction: row; align-items: baseline; justify-content: space-between; gap: 16px; }
   .tile__value { font-size: 20px; text-align: right; }
