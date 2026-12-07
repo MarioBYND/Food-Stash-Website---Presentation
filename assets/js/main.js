@@ -55,6 +55,20 @@
     });
   }
 
+  // Recipe tips. This is a concept site, so nothing is sent or stored.
+  var tips = $('.tips');
+  if (tips) {
+    tips.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      var msg = $('.form__msg', tips), bad = !tips.tip.value.trim();
+      tips.tip.classList.toggle('is-invalid', bad);
+      msg.hidden = false;
+      if (bad) { msg.textContent = 'Please write your tip first.'; return; }
+      msg.textContent = 'Thank you for sharing. This is a concept site, so your tip was not saved.';
+      tips.reset();
+    });
+  }
+
   // Food Knowledge A to Z: search, category filters and letter jump
   var az = $('.az');
   if (az) {
@@ -102,7 +116,7 @@
       var t = q.trim().toLowerCase();
       var hits = window.SEARCH_INDEX.filter(function (x) { return !t || (x.n + ' ' + x.d + ' ' + x.k).toLowerCase().indexOf(t) !== -1; });
       results.innerHTML = hits.map(function (x) {
-        return '<a class="card card--menu" href="' + x.u + '"><div class="card__img"><img src="' + x.i + '" alt="" loading="lazy" width="648" height="486"></div>' +
+        return '<a class="card card--menu" href="' + x.u + '"><div class="card__img">' + (x.i ? '<img src="' + x.i + '" alt="" loading="lazy" width="648" height="486">' : '<div class="blank"><span>' + esc(x.n) + '</span></div>') + '</div>' +
           '<div class="card__text"><span class="card__kind">' + x.t + '</span><h3>' + esc(x.n) + '</h3><p>' + esc(x.d) + '</p></div></a>';
       }).join('');
       count.textContent = !t ? 'Showing all ' + hits.length + ' foods and recipes.' : hits.length ? hits.length + (hits.length === 1 ? ' result' : ' results') + ' for "' + q.trim() + '".' : 'Nothing matches "' + q.trim() + '". Try a food or an ingredient, like "tomato".';

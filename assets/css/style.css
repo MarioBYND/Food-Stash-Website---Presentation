@@ -217,6 +217,9 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 .facts div { display: flex; align-items: baseline; justify-content: space-between; gap: 24px; padding: 16px 0; border-bottom: 1px solid var(--line); }
 .facts dt { font-weight: 500; line-height: 1.2; color: var(--muted); }
 .facts dd { margin: 0; font-size: 20px; font-weight: 600; line-height: 1.2; letter-spacing: -.01em; text-align: right; }
+.hero-item__name--xlong { font-size: clamp(30px, 3.4vw, 48px); line-height: 1.05; letter-spacing: -.03em; }
+.blank { width: 100%; height: 100%; display: flex; align-items: flex-end; padding: 20px; background: var(--sand); color: var(--muted); font-size: 20px; font-weight: 600; letter-spacing: -.01em; }
+.hero-item__img .blank { padding: 32px; font-size: 32px; }
 .knowledge { padding-top: 96px; }
 .knowledge__col { width: calc(50% - 24px); display: flex; flex-direction: column; gap: 48px; }
 .sec { display: flex; flex-direction: column; gap: 16px; padding-bottom: 48px; border-bottom: 1px solid var(--line); }
@@ -237,6 +240,15 @@ button { cursor: pointer; background: none; border: 0; padding: 0; }
 .note > span:first-child { color: var(--muted); }
 .note a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
 .related { padding-top: 48px; padding-bottom: 128px; display: flex; flex-direction: column; gap: 24px; }
+.related--foods { padding-top: 96px; padding-bottom: 48px; }
+.sec--tips { border-bottom: 0; padding-bottom: 0; }
+.tips { display: flex; flex-direction: column; gap: 12px; margin-top: 8px; }
+.tips textarea, .tips input { width: 100%; padding: 16px; border: 1px solid var(--field); border-radius: 8px; background: #fff; }
+.tips input { height: 56px; padding: 0 16px; }
+.tips textarea { resize: vertical; }
+.tips ::placeholder { color: var(--placeholder); opacity: 1; }
+.tips textarea:focus, .tips input:focus { outline: 0; border-color: var(--ink); }
+.tips .is-invalid { border-color: #c0392b; }
 .related__head { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 
 /* Footer */
